@@ -1,8 +1,9 @@
 # Multi-Muse Handover
 
-Multiple Muse assistants can't message each other. If you run more than one
-(say, one on your phone and one on your computer), you end up copy-pasting
-between them like a courier.
+Linking multiple Muse accounts directly has one big risk: account
+association. If one account gets flagged, the others can get dragged
+down with it. So many people keep their Muses unlinked, and end up
+copy-pasting between them like a courier.
 
 This is the fix we actually use: a **private GitHub repo** both Muses can
 access, acting as a shared mailbox and task queue.

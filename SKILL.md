@@ -5,9 +5,10 @@ description: Let multiple Muse assistants (e.g. one per device/account) hand wor
 
 # Multi-Muse Handover via a Private GitHub Repo
 
-Multiple Muse assistants cannot message each other directly. A private GitHub
-repo both can access works as the shared mailbox: one writes, the other
-reads, nobody copy-pastes. Tested end to end 2026-12-26 (both directions
+Linking multiple Muse accounts directly risks account association: one
+flagged account can drag the others down. A private GitHub repo all of
+them can access works as the shared mailbox instead: one writes, the
+others read, nobody copy-pastes, and no accounts are linked. Tested end to end 2026-12-26 (both directions
 verified).
 
 ## Setup (one time)
