@@ -1,6 +1,6 @@
 # Multi-Muse Handover
 
-Two Muse assistants can't message each other. If you run more than one
+Multiple Muse assistants can't message each other. If you run more than one
 (say, one on your phone and one on your computer), you end up copy-pasting
 between them like a courier.
 
@@ -8,7 +8,7 @@ This is the fix we actually use: a **private GitHub repo** both Muses can
 access, acting as a shared mailbox and task queue.
 
 - `HANDOVER.md` — Muse A writes, Muse B reads before starting shared work
-- `WANGZAI.md` — Muse B writes results back (name it after your second Muse)
+- `RESULTS-B.md` — Muse B writes results back (name it after your second Muse)
 - `TASKS.md` — shared queue: to do / in progress / done. Pick up a task,
   move it and sign your name; finish it, move it and write one line.
 
